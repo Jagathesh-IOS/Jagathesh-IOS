@@ -13,8 +13,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/Jagathesh-IOS?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=F05138&color=C93A24" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/Jagathesh-IOS?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=F05138&color=C93A24" alt="Stars"/>
+<img src="https://img.shields.io/badge/Experience-9.5%2B_years-F05138?style=for-the-badge&logo=apple&logoColor=white&labelColor=C93A24" alt="Experience"/>
 <img src="https://komarev.com/ghpvc/?username=Jagathesh-IOS&style=for-the-badge&label=Profile+Views&labelColor=F05138&color=C93A24" alt="Profile views"/>
 
 </div>
@@ -81,14 +80,10 @@
 <img src="https://img.shields.io/badge/CoreBluetooth-FF9F0A?style=for-the-badge&logo=bluetooth&logoColor=black" alt="CoreBluetooth"/>
 <img src="https://img.shields.io/badge/Core_Data-C93A24?style=for-the-badge" alt="Core Data"/>
 <img src="https://img.shields.io/badge/Combine-F05138?style=for-the-badge" alt="Combine"/>
-<img src="https://img.shields.io/badge/async%2Fawait-FF9F0A?style=for-the-badge" alt="async/await"/>
+<br/>
 <img src="https://img.shields.io/badge/MVVM--C-C93A24?style=for-the-badge" alt="MVVM-C"/>
 <img src="https://img.shields.io/badge/SOLID_Principles-FF9F0A?style=for-the-badge&logoColor=black" alt="SOLID Principles"/>
-<br/>
 <img src="https://img.shields.io/badge/XCTest-F05138?style=for-the-badge" alt="XCTest"/>
-<img src="https://img.shields.io/badge/SonarCloud-C93A24?style=for-the-badge&logo=sonarcloud&logoColor=white" alt="SonarCloud"/>
-<img src="https://img.shields.io/badge/Keychain_%26_Encryption-F05138?style=for-the-badge" alt="Keychain and Encryption"/>
-<img src="https://img.shields.io/badge/App_Store_Connect-FF9F0A?style=for-the-badge&logo=appstore&logoColor=black" alt="App Store Connect"/>
 
 <br/><br/>
 
@@ -133,48 +128,10 @@
 
 ## 📊 GitHub Stats
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Jagathesh-IOS&theme=transparent&hide_border=true&ring=F05138&fire=FF9F0A&currStreakLabel=FF9F0A&sideLabels=FF9F0A&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=F05138&border_radius=16#gh-dark-mode-only">
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Jagathesh-IOS&theme=transparent&hide_border=true&ring=F05138&fire=FF9F0A&currStreakLabel=F05138&sideLabels=F05138&currStreakNum=2B2B2B&sideNums=2B2B2B&dates=F05138&border_radius=16#gh-light-mode-only">
-
-<br/><br/>
-
-<img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Jagathesh-IOS&show_icons=true&hide_border=true&bg_color=00000000&title_color=F05138&icon_color=FF9F0A&text_color=8a8a9a&ring_color=F05138&border_radius=16">
-<img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagathesh-IOS&layout=compact&hide_border=true&bg_color=00000000&title_color=F05138&text_color=8a8a9a&border_radius=16">
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## 🚀 Open-Source Playground
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Jagathesh-IOS/rxswift-sample">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jagathesh-IOS&repo=rxswift-sample&hide_border=true&border_radius=16&title_color=F05138&icon_color=FF9F0A&bg_color=00000000" alt="rxswift-sample"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Jagathesh-IOS/SpotifyClone-SwiftUI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jagathesh-IOS&repo=SpotifyClone-SwiftUI&hide_border=true&border_radius=16&title_color=F05138&icon_color=FF9F0A&bg_color=00000000" alt="SpotifyClone-SwiftUI"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Jagathesh-IOS/Instagram-Clone-in-SwiftUI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jagathesh-IOS&repo=Instagram-Clone-in-SwiftUI&hide_border=true&border_radius=16&title_color=F05138&icon_color=FF9F0A&bg_color=00000000" alt="Instagram-Clone-in-SwiftUI"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Jagathesh-IOS/walkthrough-swift-ios-onboarding">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jagathesh-IOS&repo=walkthrough-swift-ios-onboarding&hide_border=true&border_radius=16&title_color=F05138&icon_color=FF9F0A&bg_color=00000000" alt="walkthrough-swift-ios-onboarding"/>
-      </a>
-    </td>
-  </tr>
-</table>
+<img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Jagathesh-IOS&show_icons=true&hide_border=true&bg_color=00000000&title_color=F05138&icon_color=FF9F0A&text_color=8a8a9a&ring_color=F05138&border_radius=16#gh-dark-mode-only">
+<img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Jagathesh-IOS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F05138&icon_color=FF9F0A&text_color=C9D1D9&ring_color=F05138&border_radius=16#gh-light-mode-only">
+<img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagathesh-IOS&layout=compact&hide_border=true&bg_color=00000000&title_color=F05138&icon_color=FF9F0A&text_color=8a8a9a&ring_color=F05138&border_radius=16#gh-dark-mode-only">
+<img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagathesh-IOS&layout=compact&hide_border=true&bg_color=0D1117&title_color=F05138&icon_color=FF9F0A&text_color=C9D1D9&ring_color=F05138&border_radius=16#gh-light-mode-only">
 
 </div>
 
