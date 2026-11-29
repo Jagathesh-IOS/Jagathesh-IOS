@@ -8,7 +8,7 @@
 <h1 align="center">Hey there, I'm Jagathesh 👋</h1>
 
 <a href="https://github.com/Jagathesh-IOS">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=1000&color=F05138&center=true&vCenter=true&width=760&lines=Senior+iOS+Engineer+%C2%B7+9.5%2B+years+shipping+native+apps;CoreBluetooth+%C2%B7+Core+Data+%C2%B7+offline+sync;Swift%2C+UIKit+%26+SwiftUI+with+clean+architecture;Exploring+Generative+AI+%26+Agentic+AI" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=1000&color=F05138&center=true&vCenter=true&width=760&lines=Turning+requirements+into+App+Store-ready+apps;Clean%2C+testable+code+that+teams+can+maintain;Secure%2C+reliable+apps+built+for+production" alt="Typing animation" />
 </a>
 
 <br/><br/>
@@ -27,33 +27,24 @@
 
 </div>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="65%" valign="middle">
-      <p>
-        👋 Hi, I'm <b>Jagathesh R</b>, a <b>Senior iOS Engineer</b> based in <b>Coimbatore, India</b>.
-      </p>
-      <p>
-        💼 <b>9.5+ years</b> building, shipping and maintaining native iOS apps across healthcare, connected devices, mobility and food delivery.<br/>
-        🔭 Currently at <b>Bosch Global Software Technologies</b> — connected medical-device apps with <b>CoreBluetooth (BLE)</b> and <b>Core Data offline sync</b><br/>
-        🌱 Exploring <b>Generative AI</b>, <b>Agentic AI workflows</b>, <b>Python</b> and <b>SwiftUI modernisation</b><br/>
-        🤝 Open to <b>relocation</b> and new iOS opportunities<br/>
-        💬 Ask me about <b>Swift, BLE, offline sync, App Store releases and CI/CD</b>
-      </p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="./assets/profile.jpg" alt="Jagathesh R" width="240"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  👋 Hi, I'm <b>Jagathesh R</b>, a <b>Senior iOS Engineer</b> based in <b>Coimbatore, India</b>.
+</p>
+
+<p align="center">
+  🔭 Currently at <b>Bosch Global Software Technologies</b>, building connected medical-device apps.<br/>
+  🧩 I own features end to end — from requirements and technical design to testing, production support and App Store release.<br/>
+  🤝 I work closely with clients, backend engineers, QA and architects to ship reliable, maintainable apps.<br/>
+  💬 Happy to talk about iOS roles, connected-device apps and mentoring other developers.
+</p>
 
 <br/>
 
 <div align="center">
 
-| 🚀 Experience | 📲 App Store apps | 🧪 Unit-test coverage | 🧭 Domains |
-|:---:|:---:|:---:|:---:|
-| **9.5+ years** | **4 apps delivered** | **70%+ introduced** | **Healthcare · Taxi mobility · Food delivery** |
+| 🧪 Unit-test coverage | 🔌 Specialty | 🧭 Domains |
+|:---:|:---:|:---:|
+| **70%+ introduced** | **BLE devices · Offline sync** | **Healthcare · Taxi mobility · Food delivery** |
 
 </div>
 
@@ -188,7 +179,7 @@
 
 <br/><br/>
 
-<sub>💖 Looking for a Senior iOS Engineer? Let's talk — <a href="mailto:jagatheshr24@gmail.com">jagatheshr24@gmail.com</a></sub>
+<sub>💖 Thanks for stopping by — let's build something great together.</sub>
 
 </div>
 
