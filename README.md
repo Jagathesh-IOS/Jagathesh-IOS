@@ -13,7 +13,8 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Experience-9.5%2B_years-F05138?style=for-the-badge&logo=apple&logoColor=white&labelColor=C93A24" alt="Experience"/>
+<img src="https://img.shields.io/github/followers/Jagathesh-IOS?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=F05138&color=C93A24" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/Jagathesh-IOS?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=F05138&color=C93A24" alt="Stars"/>
 <img src="https://komarev.com/ghpvc/?username=Jagathesh-IOS&style=for-the-badge&label=Profile+Views&labelColor=F05138&color=C93A24" alt="Profile views"/>
 
 </div>
@@ -50,9 +51,9 @@
 
 <div align="center">
 
-| 🚀 Experience | 📲 App Store apps | 🧪 Unit-test coverage | 🏥 Domain depth |
+| 🚀 Experience | 📲 App Store apps | 🧪 Unit-test coverage | 🧭 Domains |
 |:---:|:---:|:---:|:---:|
-| **9.5+ years** | **4 apps delivered** | **70%+ introduced** | **BLE medical devices** |
+| **9.5+ years** | **4 apps delivered** | **70%+ introduced** | **Healthcare · Taxi mobility · Food delivery** |
 
 </div>
 
@@ -72,18 +73,42 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
-<img src="https://img.shields.io/badge/Objective--C-FF9F0A?style=for-the-badge&logo=apple&logoColor=black" alt="Objective-C"/>
-<img src="https://img.shields.io/badge/UIKit-C93A24?style=for-the-badge&logo=apple&logoColor=white" alt="UIKit"/>
-<img src="https://img.shields.io/badge/SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
-<br/>
-<img src="https://img.shields.io/badge/CoreBluetooth-FF9F0A?style=for-the-badge&logo=bluetooth&logoColor=black" alt="CoreBluetooth"/>
-<img src="https://img.shields.io/badge/Core_Data-C93A24?style=for-the-badge" alt="Core Data"/>
-<img src="https://img.shields.io/badge/Combine-F05138?style=for-the-badge" alt="Combine"/>
-<br/>
-<img src="https://img.shields.io/badge/MVVM--C-C93A24?style=for-the-badge" alt="MVVM-C"/>
-<img src="https://img.shields.io/badge/SOLID_Principles-FF9F0A?style=for-the-badge&logoColor=black" alt="SOLID Principles"/>
-<img src="https://img.shields.io/badge/XCTest-F05138?style=for-the-badge" alt="XCTest"/>
+<table align="center">
+  <tr>
+    <td align="right" valign="middle" nowrap><b>Languages:</b>&nbsp;</td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+      <img src="https://img.shields.io/badge/Objective--C-FF9F0A?style=for-the-badge&logo=apple&logoColor=black" alt="Objective-C"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" nowrap><b>Frameworks:</b>&nbsp;</td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/UIKit-C93A24?style=for-the-badge&logo=apple&logoColor=white" alt="UIKit"/>
+      <img src="https://img.shields.io/badge/SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
+      <img src="https://img.shields.io/badge/CoreBluetooth-FF9F0A?style=for-the-badge&logo=bluetooth&logoColor=black" alt="CoreBluetooth"/>
+      <img src="https://img.shields.io/badge/Core_Data-C93A24?style=for-the-badge" alt="Core Data"/>
+      <img src="https://img.shields.io/badge/Combine-F05138?style=for-the-badge" alt="Combine"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" nowrap><b>Architecture &amp; Patterns:</b>&nbsp;</td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/MVVM-F05138?style=for-the-badge" alt="MVVM"/>
+      <img src="https://img.shields.io/badge/VIPER-FF9F0A?style=for-the-badge" alt="VIPER"/>
+      <img src="https://img.shields.io/badge/SOLID_Principles-C93A24?style=for-the-badge" alt="SOLID Principles"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right" valign="middle" nowrap><b>Quality &amp; CI:</b>&nbsp;</td>
+    <td align="left" valign="middle">
+      <img src="https://img.shields.io/badge/XCTest-F05138?style=for-the-badge" alt="XCTest"/>
+      <img src="https://img.shields.io/badge/GitHub_Actions-FF9F0A?style=for-the-badge&logo=githubactions&logoColor=black" alt="GitHub Actions"/>
+      <img src="https://img.shields.io/badge/SonarCloud-C93A24?style=for-the-badge&logo=sonarcloud&logoColor=white" alt="SonarCloud"/>
+      <img src="https://img.shields.io/badge/SwiftLint-F05138?style=for-the-badge" alt="SwiftLint"/>
+    </td>
+  </tr>
+</table>
 
 <br/><br/>
 
@@ -128,10 +153,8 @@
 
 ## 📊 GitHub Stats
 
-<img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Jagathesh-IOS&show_icons=true&hide_border=true&bg_color=00000000&title_color=F05138&icon_color=FF9F0A&text_color=8a8a9a&ring_color=F05138&border_radius=16#gh-dark-mode-only">
-<img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Jagathesh-IOS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F05138&icon_color=FF9F0A&text_color=C9D1D9&ring_color=F05138&border_radius=16#gh-light-mode-only">
-<img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagathesh-IOS&layout=compact&hide_border=true&bg_color=00000000&title_color=F05138&icon_color=FF9F0A&text_color=8a8a9a&ring_color=F05138&border_radius=16#gh-dark-mode-only">
-<img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagathesh-IOS&layout=compact&hide_border=true&bg_color=0D1117&title_color=F05138&icon_color=FF9F0A&text_color=C9D1D9&ring_color=F05138&border_radius=16#gh-light-mode-only">
+<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Jagathesh-IOS&show_icons=true&hide_rank=true&hide=prs,contribs&bg_color=0D1117&border_color=30363D&title_color=F05138&icon_color=FF9F0A&text_color=C9D1D9&border_radius=16">
+<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagathesh-IOS&layout=compact&hide=ruby&bg_color=0D1117&border_color=30363D&title_color=F05138&icon_color=FF9F0A&text_color=C9D1D9&border_radius=16">
 
 </div>
 
